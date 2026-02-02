@@ -1,0 +1,116 @@
+/* General page styling */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(91, 229, 236); /* light blue background */
+}
+
+/* Navigation bar */
+.topnav {
+  position: relative;
+  overflow: hidden;
+  background-color: #333;
+}
+
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.topnav-centered a {
+  float: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.topnav-right {
+  float: right;
+}
+
+/* Page content */
+.content {
+  padding: 20px;
+}
+
+/* Headings */
+h1 {
+  color: rgb(11, 22, 97);
+  text-align: center;
+}
+
+h2, h3 {
+  color: rgb(7, 7, 82);
+  text-align: center;
+}
+
+
+/* Paragraph text */
+p {
+  font-family: Verdana;
+  font-size: 20px;
+  text-align: center;
+}
+
+/* Lists */
+ol, ul {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 25px;
+  color: darkgoldenrod;
+}
+
+/* Contact form styling */
+input, textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+/* Highlighted animated text */
+.highlight {
+  color: blue;
+  animation: moveText 2s infinite;
+}
+
+/* Simple animation */
+@keyframes moveText {
+  from { margin-left: 0px; }
+  to { margin-left: 20px; }
+}
+
+/* Responsive navigation menu */
+@media screen and (max-width: 600px) {
+  .topnav a, .topnav-right {
+    float: none;
+    display: block;
+  }
+
+  .topnav-centered a {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+}
+
+ul {
+  text-align: center;
+  list-style-position: inside;
+}
+
